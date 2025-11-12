@@ -1,0 +1,16 @@
+# This program checks if a customer gets a discount
+
+# Get user input
+total = float(input("Enter your total purchase amount: "))
+
+# Flow control using if, elif, else
+if total >= 100:
+    print("You get a 20% discount!")
+elif total >= 50:
+    print("You get a 10% discount!")
+else:
+    print("No discount. Spend more to save more!")
+
+# Boolean example
+is_discount = total >= 50
+print("Eligible for discount:", is_discount)
